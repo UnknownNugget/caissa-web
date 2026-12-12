@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0c0b" />
+    <meta
+      name="description"
+      content="Caissa, the chess school. Learn the pieces, train tactics, study openings, and play a rated bot."
+    />
+    <title>Caissa · the school</title>
+    <script>
+      try {
+        var theme = localStorage.getItem('caissa.theme')
+        if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme)
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-Dy8oybt7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-PW-gwWON.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
