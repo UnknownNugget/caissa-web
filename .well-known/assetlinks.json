@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.caissadev.caissa",
+    "sha256_cert_fingerprints": ["73:DB:B9:92:9E:86:2C:E3:1C:1B:C9:9A:13:A1:27:58:DC:AA:D2:67:CA:7F:1A:8D:09:66:EA:55:21:C2:8E:D7"]
+  }
+}]
